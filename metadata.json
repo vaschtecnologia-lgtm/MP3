@@ -1,0 +1,6 @@
+{
+  "name": "DJ Mixer Automático",
+  "description": "Mixagem e sincronização inteligente de BPM para músicas MP3 estilo Rekordbox/Pioneer DJ, com Auto Mix, detector de BPM offline e assistente virtual de DJ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

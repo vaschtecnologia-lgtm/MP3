@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base resets & custom global aesthetic styles matching Pioneer Rekordbox professional dark workspace */
+body {
+  background-color: #050505;
+  color: #e0e0e0;
+  font-family: var(--font-sans);
+}
+
+/* Custom Webkit scrollbar for sleek tracklists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00d4ff;
+}
+
+/* Neon Glow Effect classes */
+.neon-glow-cyan {
+  text-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+}
+
+.border-neon-cyan {
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.15);
+}
+
+/* Horizontal slide tracks */
+input[type="range"] {
+  accent-color: #00d4ff;
+}
+
+/* High contrast custom slider thumb and range for vertical faders */
+.vertical-slider {
+  writing-mode: bt-lr;
+  appearance: slider-vertical;
+  width: 8px;
+  background-color: #0a0a0a;
+}
